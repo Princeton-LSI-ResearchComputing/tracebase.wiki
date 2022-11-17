@@ -4,7 +4,7 @@ To get started, click the upload button in the menu bar at the top of the page.
 
 The upload process process ensures that samples are labeled accurately and that new data is consistent with existing data in TraceBase.  Your data is initially uploaded to a private folder, then a developer checks the data to ensure it is formatted correctly, and when ready the developer adds the data to TraceBase.  This means it is ok (and expected) for your data to be imperfectly labeled when you initially submit for upload.
 
-Use the following instructions to submit your data for upload to TraceBase.
+# Step-by-step instructions
 1. Create a Sample Sheet (see also [How to label sample information](https://docs.google.com/document/d/15C1Qp_l-QQ7eCK8Iu2wWFS8f2eUb7I11DQKz-R3mHus/edit?usp=sharing))
 [Copy](https://docs.google.com/spreadsheets/d/1To3495KxJkAtnAD9KVdzc162zKbNiYuPEVyPseQPjMQ/copy?copyComments=true) the TraceBase Animal and Sample Table Template.
    1. Fill in the `Animals` sheet. Give each mouse in your study a unique id.
