@@ -109,6 +109,8 @@ If multiple elements are labeled in a given tracer, Fcirc values are calculated 
 
 Finally, Fcirc can either be normalized to animal body weight (reported as nmol/minute/gram body weight) or not (nmol/minute/mouse).  TraceBase calculates all of these so that the researcher can select the appropriate measurement.
 
+[Github Link](https://github.com/Princeton-LSI-ResearchComputing/tracebase/blob/1a7e9f9a05b01e00fdb83b4e1e97ef54c6588302/DataRepo/models/peak_group_label.py#L464-L477)
+
 *for each element:*
 
 * Rd_g = `rate_disappearance_intact_per_gram = infusion_rate * tracer_concentration / fraction`
