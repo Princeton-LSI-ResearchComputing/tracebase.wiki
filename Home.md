@@ -2,20 +2,21 @@
 
 Slideshow overview of TraceBase:  [221011_tracebase REintroduction to lab.pptx](https://docs.google.com/presentation/d/1vIZvU5Q-hY7zUOC4fvMDuVONvQZR5jlC/edit?usp=sharing&ouid=102781029027637329166&rtpof=true&sd=true)
 
-[Structure of TraceBase for the Researcher](https://docs.google.com/document/u/2/d/13m0ErOdlm2nL_EgJ5nGvtk9kfLUbqOgGyXsO_eVris4/edit)
+[Structure of TraceBase for the Researcher](https://github.com/Princeton-LSI-ResearchComputing/tracebase/wiki/Structure-of-TraceBase-for-the-Researcher)
 
 [How does TraceBase calculate values?](https://docs.google.com/document/u/2/d/1akF5K97WtSy1Zr5m19L9IU9_itPIJ07zKCuhONDP8SY/edit)
 
-[Data Privacy and Attribution](https://docs.google.com/document/d/1Qzsv4wFOe4VJ9VvJurYxL87IQaLdL7cdaPUfk6uCP3s/edit?usp=sharing)
+[Data Privacy and Attribution](https://github.com/Princeton-LSI-ResearchComputing/tracebase/wiki/Data-Privacy-and-Attribution)
 
 [TraceBase Terms and Definitions](https://docs.google.com/spreadsheets/u/2/d/1iOHcBc2bY5vmdFfzam9-C3XkLsnoBt2WCZOG1qmzy4A/edit)
 
 
 # Uploading to TraceBase
 
-[How to Upload](https://docs.google.com/document/d/184Ml8_1Zlpo9dEqDqw3f1r0Kln5xhLmi3lVeLO0Z_bM/edit?usp=sharing)
+[How to Upload](https://github.com/Princeton-LSI-ResearchComputing/tracebase/wiki/How-to-Upload)
+ - [Upload FAQ](https://github.com/Princeton-LSI-ResearchComputing/tracebase/wiki/How-to-Upload#faq)
 
-[How to label sample information](https://docs.google.com/document/d/15C1Qp_l-QQ7eCK8Iu2wWFS8f2eUb7I11DQKz-R3mHus/edit?usp=sharing)
+[How to label sample information](https://github.com/Princeton-LSI-ResearchComputing/tracebase/wiki/How-to-label-sample-information)
 
 [How to label Mass Spec Run Information](https://docs.google.com/document/d/1Lm4br-jCB2QwbgPyzJvvgLgaO-t7Cwcq1xHyBIOlTog/edit?usp=sharing)
 
