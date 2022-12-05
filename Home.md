@@ -4,7 +4,7 @@ Slideshow overview of TraceBase:  [221011_tracebase REintroduction to lab.pptx](
 
 [Structure of TraceBase for the Researcher](https://github.com/Princeton-LSI-ResearchComputing/tracebase/wiki/Structure-of-TraceBase-for-the-Researcher)
 
-[How does TraceBase calculate values?](https://docs.google.com/document/u/2/d/1akF5K97WtSy1Zr5m19L9IU9_itPIJ07zKCuhONDP8SY/edit)
+[How does TraceBase calculate values?](https://github.com/Princeton-LSI-ResearchComputing/tracebase/wiki/How-does-TraceBase-calculate-values%3F)
 
 [Data Privacy and Attribution](https://github.com/Princeton-LSI-ResearchComputing/tracebase/wiki/Data-Privacy-and-Attribution)
 
