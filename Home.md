@@ -38,7 +38,7 @@ Slideshow overview of TraceBase:  [221011_tracebase REintroduction to lab.pptx](
 
 [How to Download](https://docs.google.com/document/d/1kHxfQpsDpRdfT0ojKMpB6sEpGxj8SVnk_XFf1XVUlCA/edit?usp=sharing)
 
-[Format of Downloaded Data](https://docs.google.com/document/d/1KLfDAVg9A3XZlhwjvm1kGzqX2R5WSpuox_-rFL5XMQM/edit?usp=sharing)
+[Format of Downloaded Data](https://github.com/Princeton-LSI-ResearchComputing/tracebase/wiki/Format-of-Downloaded-Data)
 
 [How do I analyze data downloaded from TraceBase?](https://docs.google.com/document/d/1HY8jNUHk1YVnIRf0Ypu8kinQeu0x2SnVpKHd7lzL7eQ/edit?usp=sharing)
 
